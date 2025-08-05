@@ -5,7 +5,7 @@ from email.mime.text import MIMEText
 app = Flask(__name__)
 
 # Replace these with your Zoho credentials
-sender_email = "contact@zoonztech.in"
+sender_email = "contact@zoonatech.in"
 sender_password = "Xmm4RrYd6gG2"  
 @app.route('/')
 def home():
@@ -32,7 +32,7 @@ If you have any questions or ideas, we’re just an email away.
 
 Warm regards,  
 Team Zoona  
-contact@zoonztech.in  
+contact@zoonatech.in  
 www.zoonatech.in
 """
 
@@ -51,3 +51,4 @@ www.zoonatech.in
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
+
